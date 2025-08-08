@@ -1,0 +1,12 @@
+{
+    "investments": [
+        {
+            "symbol": "MSFT",
+            "shares": 50
+        },
+        {
+            "symbol": "TSLA",
+            "shares": 10
+        }
+    ]
+}
